@@ -24,7 +24,7 @@ if (window.localStorage) {
 			menu.scrollTop = pos;
 		}
 
-		window.addEventListener('unload', function() {
+		window.addEventListener('pagehide', function() {
 			localStorage.setItem(key, menu.scrollTop);
 		}, false);
 	});
