@@ -1,5 +1,5 @@
 {
 	"name": "dg/adminer",
-	"description": "Customization for Adminer, the best database management tool written in PHP.",
-	"keywords": ["database", "mysql", "postgresql", "sqlite", "mssql", "oracle", "mongodb", "elasticsearch"]
+	"description": "🔧 Adminer Customization: a ready-to-use Adminer with a clean design, production servers marked in red, SQL autocompletion and autologin.",
+	"keywords": ["adminer", "database management", "mysql", "postgresql", "sqlite", "phpmyadmin"]
 }
