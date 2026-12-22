@@ -1,5 +1,6 @@
 {
 	"name": "dg/adminer",
 	"description": "🔧 Adminer Customization: a ready-to-use Adminer with a clean design, production servers marked in red, SQL autocompletion and autologin.",
-	"keywords": ["adminer", "database management", "mysql", "postgresql", "sqlite", "phpmyadmin"]
+	"keywords": ["adminer", "database management", "mysql", "postgresql", "sqlite", "phpmyadmin"],
+	"license": "BSD-3-Clause AND (Apache-2.0 OR GPL-2.0-only) AND MIT AND CC-BY-2.5"
 }

@@ -65,3 +65,9 @@ Export as PHP code for [Nette Forms](https://github.com/nette/forms)
 ![export](https://dg.github.io/adminer/images/screenshot6.png?v1)
 
 ![export](https://dg.github.io/adminer/images/screenshot7.png)
+
+
+License
+-------
+
+The customizations are licensed under the [New BSD License](license.md). Adminer itself is licensed under the Apache License 2.0 or GPL 2 and the other bundled works also keep [their own licenses](license.md#third-party-software).
