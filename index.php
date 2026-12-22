@@ -7,7 +7,7 @@ if (getenv('ADMINER_HTTPS_REDIRECT') === 'true' && (empty($_SERVER['HTTPS']) || 
 	exit();
 }
 
-define('ASSETS_VERSION', '1');
+define('ASSETS_VERSION', '2');
 
 if (empty($_GET['file'])) {
 	ob_start(function ($s) {

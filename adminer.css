@@ -189,6 +189,7 @@ th, td {
 thead {
 	position: sticky;
 	top: 40px;
+	z-index: 1;
 	container-type: scroll-state;
 
 	> tr {
@@ -356,6 +357,7 @@ table code {
 	position: fixed;
 	width: 100%;
 	white-space: nowrap;
+	z-index: 3;
 }
 
 #breadcrumb a {
@@ -366,6 +368,50 @@ table code {
 	background: transparent;
 	border-color: #FF9;
 	color: #FF9;
+}
+
+#jump {
+	margin-right: 10px;
+}
+
+#jump-list {
+	background: #FFF;
+	border: 1px solid #CCC;
+	box-shadow: 0 2px 5px rgb(0 0 0 / 21%);
+	line-height: 1.5;
+	margin: 0;
+	max-height: 60vh;
+	overflow: auto;
+	padding: 4px 0;
+	position: absolute;
+	top: 34px;
+}
+
+#jump-list li {
+	align-items: baseline;
+	display: flex;
+	padding: 0 4px;
+}
+
+#jump-list li > :nth-child(2) {
+	margin-left: auto;
+}
+
+#jump-list li > small {
+	color: #888;
+}
+
+#jump-list a {
+	color: #333;
+}
+
+#jump-list a:first-child {
+	margin-right: 1em;
+}
+
+#jump-list a.current {
+	background-color: #006AEB !important;
+	color: #FFF;
 }
 
 #schema .table {
@@ -591,6 +637,9 @@ td table { width: 100%; margin: 0; }
 img { vertical-align: middle; border: 0; }
 td img { max-width: 200px; max-height: 200px; }
 pre { margin: 1em 0 0; }
+mark { color: inherit; background: #FF9; }
+h2 .doc { float: right; position: sticky; right: 20px; }
+th .doc { font-weight: normal; }
 input.default { box-shadow: 1px 1px 1px #777; }
 input.required, input.maxlength, textarea.maxlength { box-shadow: 1px 1px 1px red; }
 .block { display: block; }
@@ -624,6 +673,8 @@ th:not(:hover) .column { display: none; }
 .loadmore { margin-left: 1ex; }
 td.check { text-align: right; } /* to display the checkboxes next to the data */
 tbody td.hover, .odds tbody tr:nth-child(odd) td.hover, tbody tr:hover td.hover, .js .checkable tbody .checked td.hover { background: #FFF; }
+th.sticky, td.sticky { position: sticky; left: 0; }
+tbody .sticky { background: #FFF; }
 #foot:focus { outline: none; }
 #dbs { overflow: hidden; }
 #logins, #tables { white-space: nowrap; overflow: auto; }
@@ -634,7 +685,7 @@ tbody td.hover, .odds tbody tr:nth-child(odd) td.hover, tbody tr:hover td.hover,
 #schema { margin-left: 60px; position: relative; -moz-user-select: none; -webkit-user-select: none; }
 #schema .table { border: 1px solid silver; padding: 0 2px; cursor: move; position: absolute; box-sizing: border-box; }
 #schema .references { position: absolute; }
-#help { position: absolute; border: 1px solid #999; background: #eee; padding: 5px; font-family: monospace; z-index: 1; }
+#help { position: absolute; border: 1px solid #999; background: #eee; padding: 5px; font-family: monospace; z-index: 2; }
 #menuopen { display: none; }
 
 .icon-up { background-image: url(data:image/gif;base64,R0lGODlhEgASAIEAMe7u7gAAgJmZmQAAACH5BAEAAAEALAAAAAASABIAAQIghI+py+0PTQhRTgrvfRP0nmEVOIoReZphxbauAMfyHBcAOw==); }
