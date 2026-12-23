@@ -28,6 +28,12 @@ require __DIR__ . '/../../vendor/dg/adminer/index.php'; // CHECK THAT THIS PATH 
 And then navigate your browser to this directory (i.e. `http://localhost/adminer`).
 
 
+Supported Versions
+------------------
+
+Version **3.4** is supported. Versions 3.3 and older have reached their end of support and receive no further fixes.
+
+
 Autologin
 ---------
 
