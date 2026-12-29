@@ -17,7 +17,7 @@ class AdminerSaveMenuPos
 if (window.localStorage) {
 	document.addEventListener('DOMContentLoaded', function() {
 		let key = 'menuPos@' + '<?= Adminer\DB ?>',
-			pos = localStorage.getItem(key)
+			pos = localStorage.getItem(key),
 			menu = document.getElementById('menu');
 
 		if (pos) {
